@@ -1,0 +1,55 @@
+,event_type,crops,prop
+0,Astronomical Low Tide,0.0,10.94
+1,Avalanche,0.0,1.0155
+2,Blizzard,0.0,88.9845
+3,Coastal Flood,2.06,208.25524
+4,Cold/Wind Chill,0.0,98.3525
+5,Debris Flow,0.0211,230.12477
+6,Dense Fog,0.0,12.17
+7,Dense Smoke,0.0,0.0
+8,Drought,1644.25811,18.3838
+9,Dust Devil,0.0,0.1934
+10,Dust Storm,0.0,2.9795
+11,Excessive Heat,0.07401,6.062
+12,Extreme Cold/Wind Chill,0.0,153.8358
+13,Flash Flood,233.5291,8797.46272
+14,Flood,20.76444,3343.39791
+15,Freezing Fog,0.0,0.58
+16,Frost/Freeze,504.975,0.17762
+17,Funnel Cloud,0.0,0.0
+18,Hail,551.477,3816.27147
+19,Heat,1e-05,0.0
+20,Heavy Rain,55.5922,7.29678
+21,Heavy Snow,0.0,31.69407
+22,High Surf,1.205,6.69704
+23,High Wind,113.1998,4787.24876
+24,Hurricane (Typhoon),1858.3,48960.989
+25,Ice Storm,0.0,115.7775
+26,Lake-Effect Snow,0.0,36.305
+27,Lakeshore Flood,0.0,52.036
+28,Lightning,3.49563,90.95857
+29,Marine Dense Fog,0.0,0.0
+30,Marine Hail,0.0,0.0
+31,Marine High Wind,0.0,0.202
+32,Marine Hurricane/Typhoon,0.0,0.5
+33,Marine Lightning,0.0,0.0
+34,Marine Strong Wind,0.0,1.04552
+35,Marine Thunderstorm Wind,0.0,50.092
+36,Marine Tropical Depression,0.0,0.0
+37,Marine Tropical Storm,0.0,0.0
+38,Rip Current,0.01,0.0
+39,Seiche,0.0,0.0
+40,Sleet,0.0,2.03
+41,Sneakerwave,0.0,0.0
+42,Storm Surge/Tide,0.0,5162.17574
+43,Strong Wind,3.43751,490.56475
+44,Thunderstorm Wind,289.18676,1580.96234
+45,Tornado,50.8824,6527.44847
+46,Tropical Depression,0.5,0.608
+47,Tropical Storm,435.60825,3851.2284
+48,Tsunami,0.0,9.5
+49,Volcanic Ashfall,0.0,0.0
+50,Waterspout,0.0,0.007
+51,Wildfire,67.5732,10200.35789
+52,Winter Storm,0.0,194.3162
+53,Winter Weather,0.0,21.0805
